@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AIMSE @ IEEE CBMS 2027 – AI-Driven Engineering of Trustworthy Medical Software Systems</title>
+<meta name="description" content="AIMSE Special Track at the 40th IEEE International Symposium on Computer-Based Medical Systems (CBMS 2027), Rome, 23–25 June 2027.">
+<style>
+  :root { --navy:#13225a; --teal:#4fb8c4; --teal-l:#e8f6f7; --ink:#1d2433; --muted:#5b6478; --line:#dde3ea; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif; color:var(--ink); line-height:1.6; background:#fff; }
+  a { color:var(--navy); }
+  nav { position:sticky; top:0; z-index:10; background:var(--navy); }
+  nav ul { list-style:none; margin:0 auto; padding:0 1rem; max-width:960px; display:flex; flex-wrap:wrap; gap:.25rem 1.25rem; }
+  nav a { display:block; padding:.7rem 0; color:#fff; text-decoration:none; font-size:.92rem; letter-spacing:.02em; }
+  nav a:hover { color:var(--teal); }
+  header.hero { background:linear-gradient(180deg,#fff 0%,var(--teal-l) 100%); border-bottom:4px solid var(--teal); }
+  .hero-inner { max-width:960px; margin:0 auto; padding:2rem 1rem 2.25rem; display:flex; gap:2rem; align-items:center; flex-wrap:wrap; }
+  .hero-inner img { width:170px; height:170px; flex:0 0 auto; }
+  .hero-text { flex:1 1 420px; }
+  .kicker { color:var(--teal); font-weight:700; text-transform:uppercase; letter-spacing:.08em; font-size:.85rem; margin:0; }
+  h1 { color:var(--navy); font-size:2.6rem; margin:.1rem 0 0; line-height:1.1; }
+  .subtitle { font-size:1.3rem; color:var(--navy); margin:.3rem 0 .8rem; font-weight:600; }
+  .meta { color:var(--muted); margin:0; }
+  .cta { display:inline-block; margin-top:1rem; background:var(--navy); color:#fff; padding:.55rem 1.1rem; border-radius:4px; text-decoration:none; font-weight:600; }
+  .cta:hover { background:var(--teal); }
+  main { max-width:960px; margin:0 auto; padding:0 1rem 2rem; }
+  section { padding:2rem 0 .5rem; border-bottom:1px solid var(--line); }
+  section:last-of-type { border-bottom:none; }
+  h2 { color:var(--navy); font-size:1.5rem; margin:0 0 .75rem; padding-left:.6rem; border-left:5px solid var(--teal); }
+  ul.topics li { margin:.2rem 0; }
+  table.dates { border-collapse:collapse; width:100%; max-width:560px; }
+  table.dates td { padding:.55rem .75rem; border-bottom:1px solid var(--line); }
+  table.dates td:first-child { font-weight:600; color:var(--navy); white-space:nowrap; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:1rem; }
+  .card { border:1px solid var(--line); border-top:4px solid var(--teal); border-radius:4px; padding:.9rem 1rem; }
+  .card strong { color:var(--navy); display:block; }
+  .card span { color:var(--muted); font-size:.92rem; }
+  .note { background:var(--teal-l); border-left:4px solid var(--teal); padding:.75rem 1rem; border-radius:0 4px 4px 0; }
+  footer { background:var(--navy); color:#cfd6e6; text-align:center; padding:1.25rem 1rem; font-size:.88rem; }
+  footer a { color:#fff; }
+  @media (max-width:600px){ h1{font-size:2rem;} .hero-inner img{width:120px;height:120px;} }
+</style>
+</head>
+<body>
+
+<nav>
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#topics">Topics</a></li>
+    <li><a href="#dates">Important Dates</a></li>
+    <li><a href="#submission">Submission</a></li>
+    <li><a href="#organisers">Organisers</a></li>
+    <li><a href="#committee">Programme Committee</a></li>
+    <li><a href="#publication">Publication</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<header class="hero">
+  <div class="hero-inner">
+    <a href="https://2027.cbms-conference.org/"><img src="assets/cbms2027_logo.jpg" alt="IEEE CBMS 2027 logo"></a>
+    <div class="hero-text">
+      <p class="kicker">Special Track · IEEE CBMS 2027</p>
+      <h1>AIMSE</h1>
+      <p class="subtitle">AI-Driven Engineering of Trustworthy Medical Software Systems</p>
+      <p class="meta">In conjunction with the 40th IEEE International Symposium on Computer-Based Medical Systems<br>
+      23–25 June 2027 · Università Campus Bio-Medico di Roma, Rome, Italy</p>
+      <a class="cta" href="#submission">Submit by 20 January 2027</a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<section id="about">
+  <h2>About the Special Track</h2>
+  <p>Generative AI and agentic coding tools are rapidly changing how software is specified, written, tested and maintained. In healthcare, this change meets a regulated environment (EU MDR/IVDR, IEC&nbsp;62304, the EU AI Act, FDA guidance on AI-enabled device software) where correctness, traceability, safety and accountability are essential. Medical software is also increasingly <em>AI-intensive</em>: it combines learned components with conventional code in clinical pipelines that must be validated, monitored and explained.</p>
+  <p>AIMSE brings together the software engineering and medical computing communities to address two linked questions:</p>
+  <ul>
+    <li>How can AI be used to engineer medical software more effectively <strong>without compromising safety and compliance</strong>?</li>
+    <li>How should AI-intensive medical systems themselves be engineered so that they are <strong>trustworthy in clinical use</strong>?</li>
+  </ul>
+  <p class="note">The track focuses on the <strong>software lifecycle</strong>: requirements, architecture, verification, deployment and assurance of medical software. It complements the CBMS programme on clinical AI models, data interoperability and health-data security.</p>
+</section>
+
+<section id="topics">
+  <h2>Topics of Interest</h2>
+  <p>We invite original research, experience reports, tool papers and position papers. Topics include, but are not limited to:</p>
+  <ul class="topics">
+    <li>LLM and agentic assistants for coding, testing, debugging and maintenance of clinical and medical-device software</li>
+    <li>Requirements engineering, traceability and documentation generation for regulatory compliance (MDR, IEC&nbsp;62304, EU AI Act)</li>
+    <li>Verification, validation and quality assurance of AI-generated code in safety-critical health settings</li>
+    <li>Software architectures, MLOps and continuous assurance for clinical AI systems in edge and cloud-native deployments</li>
+    <li>Testing, robustness and runtime monitoring of ML components in medical software; configuration and release management</li>
+    <li>Specifying, testing and auditing explainability and fairness as software requirements in clinical decision-support systems</li>
+    <li>Human factors of AI-assisted development: developer trust, cognitive load, and clinician–developer collaboration</li>
+    <li>Security and software supply-chain risks of AI-generated code in health software</li>
+    <li>Benchmarks, datasets and empirical studies of AI-assisted software engineering in healthcare</li>
+    <li>Education and workforce development for AI-native medical software engineering</li>
+  </ul>
+</section>
+
+<section id="dates">
+  <h2>Important Dates</h2>
+  <table class="dates">
+    <tr><td>Paper submission</td><td>20 January 2027</td></tr>
+    <tr><td>Notification of acceptance</td><td>5 March 2027</td></tr>
+    <tr><td>Camera-ready</td><td>15 March 2027</td></tr>
+    <tr><td>Early registration</td><td>15 March 2027</td></tr>
+    <tr><td>Conference</td><td>23–25 June 2027, Rome (in person)</td></tr>
+  </table>
+  <p class="meta">Dates follow the <a href="https://2027.cbms-conference.org/">main CBMS 2027 deadlines</a>. Always check the official site for updates.</p>
+</section>
+
+<section id="submission">
+  <h2>Submission Guidelines</h2>
+  <ul>
+    <li>Papers must be prepared using the <a href="https://www.ieee.org/conferences/publishing/templates.html">IEEE two-column conference template</a> (LaTeX or Word).</li>
+    <li><strong>Regular papers:</strong> up to 6 pages. Completed, original research with substantial results.</li>
+    <li><strong>Short papers:</strong> up to 4 pages. Work in progress, preliminary findings or emerging directions.</li>
+    <li><strong>Poster papers:</strong> up to 2 pages.</li>
+    <li>Submit through the official <a href="https://2027.cbms-conference.org/copia-di-journal-special-issue">CBMS 2027 submission system</a>, selecting the <strong>AIMSE</strong> special track. The link will be announced on the CBMS Submissions page.</li>
+    <li>Each paper will be reviewed by at least three members of the track Programme Committee.</li>
+    <li>Submissions must be original and not under review elsewhere. Work with human participants or sensitive clinical data must report ethics approval or exemption.</li>
+    <li>Accepted papers are expected to be included in the IEEE CBMS 2027 proceedings. At least one author must register and present in person.</li>
+  </ul>
+</section>
+
+<section id="organisers">
+  <h2>Organisers</h2>
+  <div class="grid">
+    <div class="card"><strong>Dr Hazrat Ali</strong><span>University of Stirling, United Kingdom</span></div>
+    <div class="card"><strong>Dr Ruairí O'Reilly</strong><span>Munster Technological University; Lero &amp; ADAPT, Ireland</span></div>
+    <div class="card"><strong>Dr Katsiaryna Bahamazava</strong><span>University of Limerick; Lero, Ireland</span></div>
+    <div class="card"><strong>Dr Rishikesan Kamaleswaran</strong><span>Duke University School of Medicine, USA</span></div>
+  </div>
+</section>
+
+<section id="committee">
+  <h2>Programme Committee</h2>
+  <p class="note">The Programme Committee is being finalised. Confirmed members will be listed here.</p>
+  <!-- Add confirmed members only, e.g.:
+  <ul>
+    <li>Name, Institution, Country</li>
+  </ul>
+  -->
+</section>
+
+<section id="publication">
+  <h2>Follow-up Publication</h2>
+  <p>The organisers intend to propose a journal special issue. Authors of selected papers would be invited to submit substantially extended versions. Details will be announced here once agreed.</p>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>For questions about the track, please contact Ruairí O'Reilly: <strong>ruairi.oreilly [at] mtu [dot] ie</strong>.</p>
+  <p>For general conference matters: <strong>contact [at] cbms-conference [dot] org</strong>.</p>
+</section>
+
+</main>
+
+<footer>
+  AIMSE Special Track · <a href="https://2027.cbms-conference.org/">IEEE CBMS 2027</a> · Rome, Italy, 23–25 June 2027<br>
+  CBMS 2027 logo © CBMS 2027 organisers, used to identify the parent conference.
+</footer>
+
+</body>
+</html>
