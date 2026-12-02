@@ -36,6 +36,14 @@
   .card { border:1px solid var(--line); border-top:4px solid var(--teal); border-radius:4px; padding:.9rem 1rem; }
   .card strong { color:var(--navy); display:block; }
   .card span { color:var(--muted); font-size:.92rem; }
+  .person { text-align:center; display:flex; flex-direction:column; align-items:center; gap:.35rem; }
+  .avatar { width:120px; height:120px; border-radius:50%; object-fit:cover; object-position:top; border:3px solid var(--teal-l); }
+  .initials { display:flex; align-items:center; justify-content:center; background:var(--navy); color:#fff; font-size:2rem; font-weight:700; }
+  .logo-tile { margin-top:auto; width:100%; height:56px; display:flex; align-items:center; justify-content:center; border-radius:4px; background:#fff; padding:.4rem; }
+  .logo-tile img { max-height:40px; max-width:90%; }
+  .logo-tile.dark { background:var(--navy); }
+  .logo-tile.duke { background:#012169; }
+  .logo-tile.text { color:var(--navy); font-weight:700; border:1px solid var(--line); }
   .note { background:var(--teal-l); border-left:4px solid var(--teal); padding:.75rem 1rem; border-radius:0 4px 4px 0; }
   footer { background:var(--navy); color:#cfd6e6; text-align:center; padding:1.25rem 1rem; font-size:.88rem; }
   footer a { color:#fff; }
@@ -129,11 +137,27 @@
 
 <section id="organisers">
   <h2>Organisers</h2>
-  <div class="grid">
-    <div class="card"><strong>Dr Hazrat Ali</strong><span>University of Stirling, United Kingdom</span></div>
-    <div class="card"><strong>Dr Ruairí O'Reilly</strong><span>Munster Technological University; Lero &amp; ADAPT, Ireland</span></div>
-    <div class="card"><strong>Dr Katsiaryna Bahamazava</strong><span>University of Limerick; Lero, Ireland</span></div>
-    <div class="card"><strong>Dr Rishikesan Kamaleswaran</strong><span>Duke University School of Medicine, USA</span></div>
+  <div class="grid people">
+    <div class="card person">
+      <div class="avatar initials">RO</div><!-- TODO: replace with assets/people/ruairi_oreilly.jpg -->
+      <strong>Dr Ruairí O'Reilly</strong><span>Munster Technological University; Lero &amp; ADAPT, Ireland</span>
+      <div class="logo-tile dark"><img src="assets/logos/mtu.svg" alt="Munster Technological University"></div>
+    </div>
+    <div class="card person">
+      <img class="avatar" src="assets/people/hazrat_ali.jpg" alt="Dr Hazrat Ali">
+      <strong>Dr Hazrat Ali</strong><span>University of Stirling, United Kingdom</span>
+      <div class="logo-tile"><img src="assets/logos/stirling.svg" alt="University of Stirling"></div>
+    </div>
+    <div class="card person">
+      <div class="avatar initials">KB</div>
+      <strong>Dr Katsiaryna Bahamazava</strong><span>University of Limerick; Lero, Ireland</span>
+      <div class="logo-tile text">University of Limerick</div>
+    </div>
+    <div class="card person">
+      <img class="avatar" src="assets/people/rishikesan_kamaleswaran.jpg" alt="Dr Rishikesan Kamaleswaran">
+      <strong>Dr Rishikesan Kamaleswaran</strong><span>Duke University School of Medicine, USA</span>
+      <div class="logo-tile duke"><img src="assets/logos/duke.svg" alt="Duke University"></div>
+    </div>
   </div>
 </section>
 
